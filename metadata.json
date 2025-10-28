@@ -1,0 +1,5 @@
+{
+  "name": "Event Management Dashboard",
+  "description": "An admin dashboard to manage users for various events. This application allows administrators to view a list of registered users, search for specific users, and add new users to the system through a detailed form.",
+  "requestFramePermissions": []
+}
